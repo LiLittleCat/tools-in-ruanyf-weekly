@@ -1,5 +1,75 @@
 # 工具
 
+## [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md#工具)
+
+
+1、[Entropy](https://github.com/EwenQuim/entropy)
+
+![](https://cdn.beekka.com/blogimg/asset/202406/bg2024060501.webp)
+
+一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。
+
+2、[一点守护](https://github.com/xautlx/doti-kids-router)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112801.webp)
+
+Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（[@xautlx](https://github.com/ruanyf/weekly/issues/13804) 投稿）
+
+3、[ew-color-picker](https://github.com/eveningwater/ew-color-picker)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112802.webp)
+
+一个插件式的颜色选择器，用于 Web 应用。（[@eveningwater](https://github.com/ruanyf/weekly/issues/13836) 投稿）
+
+4、[AppScreenMark](https://appscreenmark.mioking.com/zh)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112803.webp)
+
+免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（[@Sarry16108](https://github.com/ruanyf/weekly/issues/13883) 投稿）
+
+5、[蒙太奇字幕翻译器](https://github.com/MontageSubs/subtitle-translator)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112901.webp)
+
+开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github.com/ruanyf/weekly/issues/13971) 投稿）
+
+6、[101Movies](https://github.com/dexterchock/101movies)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112902.webp)
+
+开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（[@dexterchock](https://github.com/ruanyf/weekly/issues/13972) 投稿）
+
+7、[CablePeek](https://github.com/diegobruegger-prog/cablepeek)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112903.webp)
+
+开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（[@diegobruegger-prog](https://github.com/ruanyf/weekly/issues/13968) 投稿）
+
+8、[Argus](https://github.com/Ray-lea/Argus)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112904.webp)
+
+Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（[@Ray-lea](https://github.com/ruanyf/weekly/issues/13988) 投稿）
+
+9、[会译 HuiYi](https://github.com/LingyiChen-AI/huiyi)
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112905.webp)
+
+Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.com/ruanyf/weekly/issues/13991) 投稿）
+
+10、[裘钟](https://github.com/oodzchen/rime-desktop)（Rime Desktop）
+
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112909.webp)
+
+跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（[@oodzchen](https://github.com/ruanyf/weekly/issues/14025) 投稿）
+
+11、[RustNet](https://github.com/domcyrus/rustnet)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120204.webp)
+
+跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（[@domcyrus](https://github.com/ruanyf/weekly/issues/14138) 投稿）
+
+
 ## [科技爱好者周刊（第 421 期）：AI 的疯狂造富](https://github.com/ruanyf/weekly/blob/master/docs/issue-421.md#工具)
 
 

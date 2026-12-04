@@ -29,107 +29,99 @@
 - [资源](https://cdn.jsdelivr.net/gh/LiLittleCat/tools-in-ruanyf-weekly/docs/resources.md)
 
 ## 最新一期
-<!-- <currentVersion>421</currentVersion> -->
+<!-- <currentVersion>422</currentVersion> -->
 <!-- Begin -->
-# [科技爱好者周刊（第 421 期）：AI 的疯狂造富](https://github.com/ruanyf/weekly/blob/master/docs/issue-421.md)
+# [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md)
 ### 工具
 
 
-1、[Ladybird](https://ladybird.org/)
+1、[Entropy](https://github.com/EwenQuim/entropy)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112403.webp)
+![](https://cdn.beekka.com/blogimg/asset/202406/bg2024060501.webp)
 
-Ladybird 是一个全新的开源浏览器，它的底层引擎是从头写的，跟市场上所有浏览器都不一样，是一个真正的独立替代方案。
+一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。
 
-本周，它发布了 alpha 版，也就是第一个可用版本（下图）。我推荐大家关注，它很可能将来会取代 Firefox 的位置。
+2、[一点守护](https://github.com/xautlx/doti-kids-router)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112404.webp)
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112801.webp)
 
-2、[PenGPT](https://greydanus.github.io/2026/11/12/pengpt/)
+Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（[@xautlx](https://github.com/ruanyf/weekly/issues/13804) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112517.webp)
+3、[ew-color-picker](https://github.com/eveningwater/ew-color-picker)
 
-一个小型转换器（transformer），可以将英文输入转成手写字体，或者生成手绘草图。
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112802.webp)
 
-3、[ScreenPlay](https://gitlab.com/kelteseth/ScreenPlay)
+一个插件式的颜色选择器，用于 Web 应用。（[@eveningwater](https://github.com/ruanyf/weekly/issues/13836) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202408/bg2024082203.webp)
+4、[AppScreenMark](https://appscreenmark.mioking.com/zh)
 
-一款适用于 Windows 和 OSX 的开源动态壁纸应用。
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112803.webp)
 
-4、[Plasmo](https://github.com/PlasmoHQ/plasmo)
+免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（[@Sarry16108](https://github.com/ruanyf/weekly/issues/13883) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202408/bg2024082205.webp)
+5、[蒙太奇字幕翻译器](https://github.com/MontageSubs/subtitle-translator)
 
-一个开发 Chrome 浏览器插件的框架。
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112901.webp)
 
-5、[Trace](https://github.com/lxyeternal/Trace)
+开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github.com/ruanyf/weekly/issues/13971) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112202.webp)
+6、[101Movies](https://github.com/dexterchock/101movies)
 
-一个 macOS 菜单栏应用，自动记录你打开的应用、窗口、文件、网页，以及停留了多久，不需要手动计时。（[@lxyeternal](https://github.com/ruanyf/weekly/issues/13610) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112902.webp)
 
-6、[Uptime Polaris](https://github.com/XingLingQAQ/UptimePolaris)
+开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（[@dexterchock](https://github.com/ruanyf/weekly/issues/13972) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112201.webp)
+7、[CablePeek](https://github.com/diegobruegger-prog/cablepeek)
 
-开源的服务监控系统，检查网站是否在线，采集服务器指标，在状态变化时发送通知，可以部署在 Cloudflare Worker。（[@XingLingQAQ](https://github.com/ruanyf/weekly/issues/13628) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112903.webp)
 
-7、[GuestPass](https://github.com/fengyiqicoder/guestpass)
+开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（[@diegobruegger-prog](https://github.com/ruanyf/weekly/issues/13968) 投稿）
 
-这个工具可以把 Claude Code、Codex、Gemini CLI 的会话，变成一个链接，通过 Cloudflare tunnel 分享出去。访问该链接，就能实时访问/操作该会话，不需要安装 Agent 软件。（[@fengyiqicoder](https://github.com/ruanyf/weekly/issues/13613) 投稿）
+8、[Argus](https://github.com/Ray-lea/Argus)
 
-8、[vl](https://github.com/foursmith/vl)
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112904.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112302.webp)
+Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（[@Ray-lea](https://github.com/ruanyf/weekly/issues/13988) 投稿）
 
-一个终端环境，将 VS Code 的体验搬到终端里面。（[@ourongxing](https://github.com/ruanyf/weekly/issues/13633) 投稿）
+9、[会译 HuiYi](https://github.com/LingyiChen-AI/huiyi)
 
-9、[Locus](https://github.com/sao-coding/locus)
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112905.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112303.webp)
+Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.com/ruanyf/weekly/issues/13991) 投稿）
 
-开源的 Windows 数据库客户端，单个 exe，不用安装，支持 MySQL/MariaDB、PostgreSQL、SQLite、Redis、Oracle。最大特点是 Rust + GPUI 编写，不会出现卡顿，查询结果边传输边显示。（[@sao-coding](https://github.com/ruanyf/weekly/issues/13646) 投稿）
+10、[裘钟](https://github.com/oodzchen/rime-desktop)（Rime Desktop）
 
-10、[TabRetake](https://github.com/gnawbit/tabretake)
+![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112909.webp)
 
-根据设置，自动操作网页、录制演示视频的工具。（[@gnawbit](https://github.com/ruanyf/weekly/issues/13728) 投稿）
+跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（[@oodzchen](https://github.com/ruanyf/weekly/issues/14025) 投稿）
 
-11、[AllInOneIME](https://github.com/MicroZ-LLC/AllInOneIME)
+11、[RustNet](https://github.com/domcyrus/rustnet)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112516.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120204.webp)
 
-macOS 的开源输入法，平时可用作拼音输入，句子开头打 @ 可以在输入框中调用 AI 结果。（[@melatonin98034](https://github.com/ruanyf/weekly/issues/13764) 投稿）
+跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（[@domcyrus](https://github.com/ruanyf/weekly/issues/14138) 投稿）
 
 
 ### 资源
 
 
-1、[圆明园数字复原计划](https://github.com/Ivan666jjj/yuanmingyuan-restoration)
+1、[从零训练你的 GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112101.webp)
+英文仓库“[How to Train Your GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)”的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（[@l0K1ngg](https://github.com/ruanyf/weekly/issues/14102) 投稿）
 
-数字还原圆明园，目前完成了15景的还原图，其中2景可以三维浏览。（[@Ivan666jjj](https://github.com/ruanyf/weekly/issues/13579) 投稿）
+2、[3D 特诺奇蒂特兰](https://tenochtitlan.thomaskole.nl/index.html)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112102.webp)
+![](https://cdn.beekka.com/blogimg/asset/202502/bg2025021816.webp)
 
-2、[Ohmwork](https://github.com/linjiejim/ohmwork)
+印加帝国的首都——特诺奇蒂特兰——曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112515.webp)
+这个项目对特诺奇蒂特兰进行 3D 重建。
 
-学习电路知识的零基础互动式教程，每个概念配一个互动小实验，从电压电流讲到传感器、射频和 PCB 设计。（[@linjiejim](https://github.com/ruanyf/weekly/issues/13751) 投稿）
+3、[2D 游戏开发入门](https://github.com/2DGD-F0TH/2DGD_F0TH)（2D Game Development: From Zero To Hero）
 
-3、[deflate x-ray](https://hrih.si/projects/deflate-xray/)
+![](https://cdn.beekka.com/blogimg/asset/202501/bg2025010804.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112523.webp)
-
-这个网站可以将文件的压缩过程，用动画表示出来，让你了解到底是怎么压缩的。
-
-4、[小旧金山](https://smallsf.com/)
-
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112524.webp)
-
-一个互动式地图，用像素图呈现真实的旧金山。
+一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。
 
 
 ### 言论
@@ -137,37 +129,43 @@ macOS 的开源输入法，平时可用作拼音输入，句子开头打 @ 可�
 
 1、
 
-如果 AI 生成了一个经 Lean 语言验证的黎曼猜想证明，而这个证明对人类来说是无法理解的，数学家会作何感想？
+我们的世界在日益边缘化没有智能手机的人群。我的父母因为没有智能手机，很多事情都举步维艰，从坐飞机、使用超市优惠券到验证身份，无一例外。
 
--- [3Blue1Brown](https://www.youtube.com/watch?v=zqzk43bSdDI)，著名的数学 Youtuber
+再过10到20年，世界会不会边缘化不使用 AI 的人？
+
+-- [《你试过使用 Agent 吗？》](https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/)
 
 2、
 
-在旧金山，你可以率先看到未来。 
+AI 的发展速度远远超出了我的预期，留给人类应对挑战的时间远远不够。尽管这些系统确实会带来——事实上，它们已经带来了——许多奇迹，但它们也带来了巨大的灾难风险。
 
--- [一个 OpenAI 前员工](https://situational-awareness.ai/)
+-- [Michael Nielsen](https://neuralnetworksanddeeplearning.com/)，量子科学家，解释为什么把自己的免费教程《神经网络和深度学习》从网上取下
 
 3、
 
-大模型的使用者分成两种。一种人充满了好奇心和责任心，将大模型用来放大自身的能力，提升自己的工作效率和理解深度。
+如今，程序员的价值体现在，理解哪些东西可以构建，哪些东西值得构建，以及决定构建这些东西时需要权衡哪些利弊？哪些特性至关重要？如何确保它们的性能和安全性等等。
 
-另一种人比较懒惰，只充当“人肉代理”，把收到的需求放到输入框里，然后点击“生成”按钮进行处理。
+唯一一项价值正在逐渐消失的程序员技能，就是坐下来编写代码的能力。不幸的是，编写代码正是很多程序员真正喜欢的事情，那是他们工作中最喜欢的部分。
 
--- [《聪明人怎样使用工具》](https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools)
+-- [西蒙·威利森](https://simonwillison.net/2026/Nov/29/lennys-podcast/)，著名程序员
 
 4、
 
-由于 AI 降低了制造业的智能成本，长期来看，原材料将在制成品成本中占据更大的份额。这使得采矿业在 AI 时代成为一个极其重要的行业。
+去年很好玩。那时候，模型还没那么厉害，所以每个细节我都得自己在意。每一样东西，我都一直推，推到里面有我的想法、我的设计为止。工具在旁边帮忙，方向盘在我手上。
 
--- [《硬件即软件》](https://unchartedterritories.tomaspueyo.com/p/hardware-is-software)
+现在角色反过来了。我们把想要的说出来，然后看着东西做完、送回来。越来越多时候，我们只是看着，模型在推着我赛跑。 
+
+-- [《Ryo 的日志》](https://ryo.lu/journal/the-race-is-not-inevitable?locale=zh)
 
 5、
 
-你把 AI 生成的代码称为“AI 垃圾”，通常只是表明你根本没读过它。只有当你止步于此，这种侮辱才成立。
+任何与电脑打交道的人，都可能患上电脑病。这是一种非常严重的疾病，会干扰工作。
 
-如果你愿意投入大量精力，不断完善这些代码，它可以成为值得信赖的东西。
+症状就是你放下手里的工作，开始玩弄电脑。它太神奇了，你可以设置各种开关。如果你足够聪明，很快就能在一台机器上完成越来越复杂的操作。
 
--- [《AI 作为一种生活方式的选择》](https://grahamdumpleton.me/posts/2026/11/ai-as-a-lifestyle-choice/)
+你满足于玩弄电脑，简直上瘾了，有一种看到自己能做多少事情的快感。
+
+-- [理查德·费曼](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)，著名物理学家
 
 
 <!-- End -->

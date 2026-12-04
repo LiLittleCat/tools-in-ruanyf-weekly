@@ -1,5 +1,27 @@
 # 资源
 
+## [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md#资源)
+
+
+1、[从零训练你的 GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)
+
+英文仓库“[How to Train Your GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)”的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（[@l0K1ngg](https://github.com/ruanyf/weekly/issues/14102) 投稿）
+
+2、[3D 特诺奇蒂特兰](https://tenochtitlan.thomaskole.nl/index.html)
+
+![](https://cdn.beekka.com/blogimg/asset/202502/bg2025021816.webp)
+
+印加帝国的首都——特诺奇蒂特兰——曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。
+
+这个项目对特诺奇蒂特兰进行 3D 重建。
+
+3、[2D 游戏开发入门](https://github.com/2DGD-F0TH/2DGD_F0TH)（2D Game Development: From Zero To Hero）
+
+![](https://cdn.beekka.com/blogimg/asset/202501/bg2025010804.webp)
+
+一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。
+
+
 ## [科技爱好者周刊（第 421 期）：AI 的疯狂造富](https://github.com/ruanyf/weekly/blob/master/docs/issue-421.md#资源)
 
 
