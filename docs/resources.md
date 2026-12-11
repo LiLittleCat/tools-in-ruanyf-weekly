@@ -1,5 +1,23 @@
 # 资源
 
+## [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md#资源)
+
+
+1、[唐诗 GPT](https://github.com/zhushen12580/tangshi-gpt)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120803.webp)
+
+在浏览器里，用唐诗训练一个模型，让它学会写唐诗，训练过程可视化显示，适合想直观了解 GPT 训练过程的人。（[@zhushen12580](https://github.com/ruanyf/weekly/issues/14448) 投稿）
+
+2、[电子游戏关卡博物馆](https://noclip.website/)
+
+![](https://cdn.beekka.com/blogimg/asset/202512/bg2025121902.webp)
+
+这个网站收集了很多老游戏的关卡，并且把它们都转成了 WebAssembly，你可以在浏览器预览这些关卡（下图）。
+
+![](https://cdn.beekka.com/blogimg/asset/202512/bg2025121904.webp)
+
+
 ## [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md#资源)
 
 

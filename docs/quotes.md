@@ -1,5 +1,37 @@
 # 言论
 
+## [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md#言论)
+
+
+1、
+
+人类的研究成果，就像从树上摘果子，你把种子再种下去，就能长出更多的树。AI 的成果就像开矿，你一次性摘到了所有的果子，什么也长不出来，之后大地就变得荒芜了。
+
+-- [陶哲轩](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)，著名数学家（[@funyeah](https://github.com/ruanyf/weekly/issues/14574) 投稿）
+
+2、
+
+我精疲力竭了。一方面，我对 AI 带来的种种可能性，感到无比兴奋；另一方面，我感觉自己跟不上节奏。
+
+要做的事情太多，需要改变的事情太多，想要探索和实现的想法也太多，注意力非常分散。
+
+我现在能更轻松地将想法变成现实，但想要引起用户的注意，进行传播，感觉比以往任何时候都更加困难，根本没人关注你做的东西。
+
+-- [Hacker News 读者](https://news.ycombinator.com/item?id=50808749)
+
+3、
+
+AI 使论文写作变得轻而易举，论文不再是衡量学术能力和学术成果的重要指标。学者们应该专注于解决实际问题，而不是仅仅产出文字。
+
+-- [《写论文不再是一种信号》](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
+
+4、
+
+在一部电影里，情报官都遵守一条规则：如果九名情报官员达成一致，第十位必须假设他们全错并寻求替代方案。这不是故意唱反调，而是因为共识是危险的，群体思维会致命。
+
+-- [《第十个人》](https://blainsmith.com/articles/10th-person/)
+
+
 ## [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md#言论)
 
 

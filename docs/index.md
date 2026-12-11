@@ -29,99 +29,101 @@
 - [资源](https://cdn.jsdelivr.net/gh/LiLittleCat/tools-in-ruanyf-weekly/docs/resources.md)
 
 ## 最新一期
-<!-- <currentVersion>422</currentVersion> -->
+<!-- <currentVersion>423</currentVersion> -->
 <!-- Begin -->
-# [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md)
+# [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md)
 ### 工具
 
 
-1、[Entropy](https://github.com/EwenQuim/entropy)
+1、[meta](https://github.com/gitkb/meta)
 
-![](https://cdn.beekka.com/blogimg/asset/202406/bg2024060501.webp)
+一个管理多 Git 仓库的工具，它可以让关联项目不必放在一个 monorepo 里面，而是作为多个独立仓库进行统一管理。
 
-一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。
+2、[猫密码](https://www.catpassword.com/)
 
-2、[一点守护](https://github.com/xautlx/doti-kids-router)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120906.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112801.webp)
+一个生成随机密码的网站，使用 Web Crypto API，可以离线使用。UI 是一只猫踩过键盘的动画。
 
-Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（[@xautlx](https://github.com/ruanyf/weekly/issues/13804) 投稿）
+3、[SwiftCrossUI](https://github.com/moreSwift/swift-cross-ui)
 
-3、[ew-color-picker](https://github.com/eveningwater/ew-color-picker)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120918.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112802.webp)
+一套跨平台的 UI 组件，用来通过 Swift 语言，为各种桌面和手机系统，生成原生的图形界面应用。
 
-一个插件式的颜色选择器，用于 Web 应用。（[@eveningwater](https://github.com/ruanyf/weekly/issues/13836) 投稿）
+4、[Weavon](https://github.com/weavon/weavon)
 
-4、[AppScreenMark](https://appscreenmark.mioking.com/zh)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121010.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112803.webp)
+一个命令行工具，用来转换文档格式，支持 Markdown、Word、HTML、LaTeX、PDF 等数十种格式互转，可以充当 Pandoc 的替代品。
 
-免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（[@Sarry16108](https://github.com/ruanyf/weekly/issues/13883) 投稿）
+5、[dfdu](https://github.com/jordond/dfdu)
 
-5、[蒙太奇字幕翻译器](https://github.com/MontageSubs/subtitle-translator)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121011.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112901.webp)
+一个终端应用，可视化展示磁盘占用情况。
 
-开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github.com/ruanyf/weekly/issues/13971) 投稿）
+6、[MoCast](https://github.com/ismoshushi/mocast)
 
-6、[101Movies](https://github.com/dexterchock/101movies)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120501.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112902.webp)
+安卓的播客客户端，把订阅、播放、字幕、翻译放在一起，可以为英文播客生成中文字幕。（[@ismoshushi](https://github.com/ruanyf/weekly/issues/14196) 投稿）
 
-开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（[@dexterchock](https://github.com/ruanyf/weekly/issues/13972) 投稿）
+7、[ezNTFS](https://github.com/ixiehao/ezNTFS)
 
-7、[CablePeek](https://github.com/diegobruegger-prog/cablepeek)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120502.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112903.webp)
+让 Mac 电脑读写 NTFS 格式的设备，免费开源。（[@ixiehao](https://github.com/ruanyf/weekly/issues/14198) 投稿）
 
-开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（[@diegobruegger-prog](https://github.com/ruanyf/weekly/issues/13968) 投稿）
+8、[netwatch](https://github.com/matthart1983/netwatch)
 
-8、[Argus](https://github.com/Ray-lea/Argus)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120503.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112904.webp)
+终端里的网络诊断工具，实时抓包并解码，显示每个连接属于哪个进程。（[@matthart1983](https://github.com/ruanyf/weekly/issues/14296) 投稿）
 
-Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（[@Ray-lea](https://github.com/ruanyf/weekly/issues/13988) 投稿）
+9、[SQLiteAnything](https://github.com/topcss/SQLiteAnything)
 
-9、[会译 HuiYi](https://github.com/LingyiChen-AI/huiyi)
+这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Reids、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（[@topcss](https://github.com/ruanyf/weekly/issues/14378) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112905.webp)
+10、[Noda](https://github.com/woodti/noda)（诺达画板）
 
-Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.com/ruanyf/weekly/issues/13991) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120801.webp)
 
-10、[裘钟](https://github.com/oodzchen/rime-desktop)（Rime Desktop）
+macOS 原生应用，无限白板，用于绘制架构图，可以切换 Excalidraw 风格和 Draw.io 风格，安装包仅 3.4 MB。（[@woodti](https://github.com/ruanyf/weekly/issues/14489) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112909.webp)
+11、[Voxril](https://github.com/Harrison-Yuan/Voxril)
 
-跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（[@oodzchen](https://github.com/ruanyf/weekly/issues/14025) 投稿）
+一个翻唱应用，将歌曲里面歌手的声音换成你的声音。（[@Harrison-Yuan](https://github.com/ruanyf/weekly/issues/14507) 投稿）
 
-11、[RustNet](https://github.com/domcyrus/rustnet)
+12、[GitStride](https://github.com/zwyyy456/gitstride)（迹程）
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120204.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120802.webp)
 
-跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（[@domcyrus](https://github.com/ruanyf/weekly/issues/14138) 投稿）
+iOS/macOS 应用，GitHub Projects 的客户端，用 GitHub Projects 来管理项目。（[@zwyyy456](https://github.com/ruanyf/weekly/issues/14436) 投稿）
+
+13、[Frostline](https://github.com/Yvsleyen00941/Frostline)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120804.webp)
+
+一个 Mac/Win 应用，让桌面下雪，落在每个打开的窗口顶部，慢慢积厚；每隔一段时间，一辆红色的小铲车会开过来铲雪。（[@Yvsleyen00941](https://github.com/ruanyf/weekly/issues/14483) 投稿）
 
 
 ### 资源
 
 
-1、[从零训练你的 GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)
+1、[唐诗 GPT](https://github.com/zhushen12580/tangshi-gpt)
 
-英文仓库“[How to Train Your GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)”的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（[@l0K1ngg](https://github.com/ruanyf/weekly/issues/14102) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120803.webp)
 
-2、[3D 特诺奇蒂特兰](https://tenochtitlan.thomaskole.nl/index.html)
+在浏览器里，用唐诗训练一个模型，让它学会写唐诗，训练过程可视化显示，适合想直观了解 GPT 训练过程的人。（[@zhushen12580](https://github.com/ruanyf/weekly/issues/14448) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202502/bg2025021816.webp)
+2、[电子游戏关卡博物馆](https://noclip.website/)
 
-印加帝国的首都——特诺奇蒂特兰——曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。
+![](https://cdn.beekka.com/blogimg/asset/202512/bg2025121902.webp)
 
-这个项目对特诺奇蒂特兰进行 3D 重建。
+这个网站收集了很多老游戏的关卡，并且把它们都转成了 WebAssembly，你可以在浏览器预览这些关卡（下图）。
 
-3、[2D 游戏开发入门](https://github.com/2DGD-F0TH/2DGD_F0TH)（2D Game Development: From Zero To Hero）
-
-![](https://cdn.beekka.com/blogimg/asset/202501/bg2025010804.webp)
-
-一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。
+![](https://cdn.beekka.com/blogimg/asset/202512/bg2025121904.webp)
 
 
 ### 言论
@@ -129,43 +131,31 @@ Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分�
 
 1、
 
-我们的世界在日益边缘化没有智能手机的人群。我的父母因为没有智能手机，很多事情都举步维艰，从坐飞机、使用超市优惠券到验证身份，无一例外。
+人类的研究成果，就像从树上摘果子，你把种子再种下去，就能长出更多的树。AI 的成果就像开矿，你一次性摘到了所有的果子，什么也长不出来，之后大地就变得荒芜了。
 
-再过10到20年，世界会不会边缘化不使用 AI 的人？
-
--- [《你试过使用 Agent 吗？》](https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/)
+-- [陶哲轩](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)，著名数学家（[@funyeah](https://github.com/ruanyf/weekly/issues/14574) 投稿）
 
 2、
 
-AI 的发展速度远远超出了我的预期，留给人类应对挑战的时间远远不够。尽管这些系统确实会带来——事实上，它们已经带来了——许多奇迹，但它们也带来了巨大的灾难风险。
+我精疲力竭了。一方面，我对 AI 带来的种种可能性，感到无比兴奋；另一方面，我感觉自己跟不上节奏。
 
--- [Michael Nielsen](https://neuralnetworksanddeeplearning.com/)，量子科学家，解释为什么把自己的免费教程《神经网络和深度学习》从网上取下
+要做的事情太多，需要改变的事情太多，想要探索和实现的想法也太多，注意力非常分散。
+
+我现在能更轻松地将想法变成现实，但想要引起用户的注意，进行传播，感觉比以往任何时候都更加困难，根本没人关注你做的东西。
+
+-- [Hacker News 读者](https://news.ycombinator.com/item?id=50808749)
 
 3、
 
-如今，程序员的价值体现在，理解哪些东西可以构建，哪些东西值得构建，以及决定构建这些东西时需要权衡哪些利弊？哪些特性至关重要？如何确保它们的性能和安全性等等。
+AI 使论文写作变得轻而易举，论文不再是衡量学术能力和学术成果的重要指标。学者们应该专注于解决实际问题，而不是仅仅产出文字。
 
-唯一一项价值正在逐渐消失的程序员技能，就是坐下来编写代码的能力。不幸的是，编写代码正是很多程序员真正喜欢的事情，那是他们工作中最喜欢的部分。
-
--- [西蒙·威利森](https://simonwillison.net/2026/Nov/29/lennys-podcast/)，著名程序员
+-- [《写论文不再是一种信号》](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
 
 4、
 
-去年很好玩。那时候，模型还没那么厉害，所以每个细节我都得自己在意。每一样东西，我都一直推，推到里面有我的想法、我的设计为止。工具在旁边帮忙，方向盘在我手上。
+在一部电影里，情报官都遵守一条规则：如果九名情报官员达成一致，第十位必须假设他们全错并寻求替代方案。这不是故意唱反调，而是因为共识是危险的，群体思维会致命。
 
-现在角色反过来了。我们把想要的说出来，然后看着东西做完、送回来。越来越多时候，我们只是看着，模型在推着我赛跑。 
-
--- [《Ryo 的日志》](https://ryo.lu/journal/the-race-is-not-inevitable?locale=zh)
-
-5、
-
-任何与电脑打交道的人，都可能患上电脑病。这是一种非常严重的疾病，会干扰工作。
-
-症状就是你放下手里的工作，开始玩弄电脑。它太神奇了，你可以设置各种开关。如果你足够聪明，很快就能在一台机器上完成越来越复杂的操作。
-
-你满足于玩弄电脑，简直上瘾了，有一种看到自己能做多少事情的快感。
-
--- [理查德·费曼](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)，著名物理学家
+-- [《第十个人》](https://blainsmith.com/articles/10th-person/)
 
 
 <!-- End -->
