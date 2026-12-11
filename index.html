@@ -446,74 +446,69 @@
 - <a href="https://cdn.jsdelivr.net/gh/LiLittleCat/tools-in-ruanyf-weekly/docs/tools.md">工具</a>
 - <a href="https://cdn.jsdelivr.net/gh/LiLittleCat/tools-in-ruanyf-weekly/docs/resources.md">资源</a></p>
 <h2 id="_4">最新一期<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<!-- <currentVersion>422</currentVersion> -->
+<!-- <currentVersion>423</currentVersion> -->
 <!-- Begin -->
-<h1 id="422-anthropic-ai"><a href="https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a><a class="headerlink" href="#422-anthropic-ai" title="Permanent link">&para;</a></h1>
+<h1 id="423"><a href="https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md">科技爱好者周刊（第 423 期）：密码学发生了什么事</a><a class="headerlink" href="#423" title="Permanent link">&para;</a></h1>
 <h3 id="_5">工具<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
-<p>1、<a href="https://github.com/EwenQuim/entropy">Entropy</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202406/bg2024060501.webp" /></p>
-<p>一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。</p>
-<p>2、<a href="https://github.com/xautlx/doti-kids-router">一点守护</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112801.webp" /></p>
-<p>Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（<a href="https://github.com/ruanyf/weekly/issues/13804">@xautlx</a> 投稿）</p>
-<p>3、<a href="https://github.com/eveningwater/ew-color-picker">ew-color-picker</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112802.webp" /></p>
-<p>一个插件式的颜色选择器，用于 Web 应用。（<a href="https://github.com/ruanyf/weekly/issues/13836">@eveningwater</a> 投稿）</p>
-<p>4、<a href="https://appscreenmark.mioking.com/zh">AppScreenMark</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112803.webp" /></p>
-<p>免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（<a href="https://github.com/ruanyf/weekly/issues/13883">@Sarry16108</a> 投稿）</p>
-<p>5、<a href="https://github.com/MontageSubs/subtitle-translator">蒙太奇字幕翻译器</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112901.webp" /></p>
-<p>开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（<a href="https://github.com/ruanyf/weekly/issues/13971">@mtsubs</a> 投稿）</p>
-<p>6、<a href="https://github.com/dexterchock/101movies">101Movies</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112902.webp" /></p>
-<p>开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（<a href="https://github.com/ruanyf/weekly/issues/13972">@dexterchock</a> 投稿）</p>
-<p>7、<a href="https://github.com/diegobruegger-prog/cablepeek">CablePeek</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112903.webp" /></p>
-<p>开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（<a href="https://github.com/ruanyf/weekly/issues/13968">@diegobruegger-prog</a> 投稿）</p>
-<p>8、<a href="https://github.com/Ray-lea/Argus">Argus</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112904.webp" /></p>
-<p>Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（<a href="https://github.com/ruanyf/weekly/issues/13988">@Ray-lea</a> 投稿）</p>
-<p>9、<a href="https://github.com/LingyiChen-AI/huiyi">会译 HuiYi</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112905.webp" /></p>
-<p>Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（<a href="https://github.com/ruanyf/weekly/issues/13991">@LingyiChen-AI</a> 投稿）</p>
-<p>10、<a href="https://github.com/oodzchen/rime-desktop">裘钟</a>（Rime Desktop）</p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112909.webp" /></p>
-<p>跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（<a href="https://github.com/ruanyf/weekly/issues/14025">@oodzchen</a> 投稿）</p>
-<p>11、<a href="https://github.com/domcyrus/rustnet">RustNet</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120204.webp" /></p>
-<p>跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（<a href="https://github.com/ruanyf/weekly/issues/14138">@domcyrus</a> 投稿）</p>
+<p>1、<a href="https://github.com/gitkb/meta">meta</a></p>
+<p>一个管理多 Git 仓库的工具，它可以让关联项目不必放在一个 monorepo 里面，而是作为多个独立仓库进行统一管理。</p>
+<p>2、<a href="https://www.catpassword.com/">猫密码</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120906.webp" /></p>
+<p>一个生成随机密码的网站，使用 Web Crypto API，可以离线使用。UI 是一只猫踩过键盘的动画。</p>
+<p>3、<a href="https://github.com/moreSwift/swift-cross-ui">SwiftCrossUI</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120918.webp" /></p>
+<p>一套跨平台的 UI 组件，用来通过 Swift 语言，为各种桌面和手机系统，生成原生的图形界面应用。</p>
+<p>4、<a href="https://github.com/weavon/weavon">Weavon</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026121010.webp" /></p>
+<p>一个命令行工具，用来转换文档格式，支持 Markdown、Word、HTML、LaTeX、PDF 等数十种格式互转，可以充当 Pandoc 的替代品。</p>
+<p>5、<a href="https://github.com/jordond/dfdu">dfdu</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026121011.webp" /></p>
+<p>一个终端应用，可视化展示磁盘占用情况。</p>
+<p>6、<a href="https://github.com/ismoshushi/mocast">MoCast</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120501.webp" /></p>
+<p>安卓的播客客户端，把订阅、播放、字幕、翻译放在一起，可以为英文播客生成中文字幕。（<a href="https://github.com/ruanyf/weekly/issues/14196">@ismoshushi</a> 投稿）</p>
+<p>7、<a href="https://github.com/ixiehao/ezNTFS">ezNTFS</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120502.webp" /></p>
+<p>让 Mac 电脑读写 NTFS 格式的设备，免费开源。（<a href="https://github.com/ruanyf/weekly/issues/14198">@ixiehao</a> 投稿）</p>
+<p>8、<a href="https://github.com/matthart1983/netwatch">netwatch</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120503.webp" /></p>
+<p>终端里的网络诊断工具，实时抓包并解码，显示每个连接属于哪个进程。（<a href="https://github.com/ruanyf/weekly/issues/14296">@matthart1983</a> 投稿）</p>
+<p>9、<a href="https://github.com/topcss/SQLiteAnything">SQLiteAnything</a></p>
+<p>这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Reids、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（<a href="https://github.com/ruanyf/weekly/issues/14378">@topcss</a> 投稿）</p>
+<p>10、<a href="https://github.com/woodti/noda">Noda</a>（诺达画板）</p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120801.webp" /></p>
+<p>macOS 原生应用，无限白板，用于绘制架构图，可以切换 Excalidraw 风格和 Draw.io 风格，安装包仅 3.4 MB。（<a href="https://github.com/ruanyf/weekly/issues/14489">@woodti</a> 投稿）</p>
+<p>11、<a href="https://github.com/Harrison-Yuan/Voxril">Voxril</a></p>
+<p>一个翻唱应用，将歌曲里面歌手的声音换成你的声音。（<a href="https://github.com/ruanyf/weekly/issues/14507">@Harrison-Yuan</a> 投稿）</p>
+<p>12、<a href="https://github.com/zwyyy456/gitstride">GitStride</a>（迹程）</p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120802.webp" /></p>
+<p>iOS/macOS 应用，GitHub Projects 的客户端，用 GitHub Projects 来管理项目。（<a href="https://github.com/ruanyf/weekly/issues/14436">@zwyyy456</a> 投稿）</p>
+<p>13、<a href="https://github.com/Yvsleyen00941/Frostline">Frostline</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120804.webp" /></p>
+<p>一个 Mac/Win 应用，让桌面下雪，落在每个打开的窗口顶部，慢慢积厚；每隔一段时间，一辆红色的小铲车会开过来铲雪。（<a href="https://github.com/ruanyf/weekly/issues/14483">@Yvsleyen00941</a> 投稿）</p>
 <h3 id="_6">资源<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
-<p>1、<a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh">从零训练你的 GPT</a></p>
-<p>英文仓库“<a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh">How to Train Your GPT</a>”的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（<a href="https://github.com/ruanyf/weekly/issues/14102">@l0K1ngg</a> 投稿）</p>
-<p>2、<a href="https://tenochtitlan.thomaskole.nl/index.html">3D 特诺奇蒂特兰</a></p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202502/bg2025021816.webp" /></p>
-<p>印加帝国的首都——特诺奇蒂特兰——曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。</p>
-<p>这个项目对特诺奇蒂特兰进行 3D 重建。</p>
-<p>3、<a href="https://github.com/2DGD-F0TH/2DGD_F0TH">2D 游戏开发入门</a>（2D Game Development: From Zero To Hero）</p>
-<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202501/bg2025010804.webp" /></p>
-<p>一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。</p>
+<p>1、<a href="https://github.com/zhushen12580/tangshi-gpt">唐诗 GPT</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202612/bg2026120803.webp" /></p>
+<p>在浏览器里，用唐诗训练一个模型，让它学会写唐诗，训练过程可视化显示，适合想直观了解 GPT 训练过程的人。（<a href="https://github.com/ruanyf/weekly/issues/14448">@zhushen12580</a> 投稿）</p>
+<p>2、<a href="https://noclip.website/">电子游戏关卡博物馆</a></p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202512/bg2025121902.webp" /></p>
+<p>这个网站收集了很多老游戏的关卡，并且把它们都转成了 WebAssembly，你可以在浏览器预览这些关卡（下图）。</p>
+<p><img alt="" src="https://cdn.beekka.com/blogimg/asset/202512/bg2025121904.webp" /></p>
 <h3 id="_7">言论<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
 <p>1、</p>
-<p>我们的世界在日益边缘化没有智能手机的人群。我的父母因为没有智能手机，很多事情都举步维艰，从坐飞机、使用超市优惠券到验证身份，无一例外。</p>
-<p>再过10到20年，世界会不会边缘化不使用 AI 的人？</p>
-<p>-- <a href="https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/">《你试过使用 Agent 吗？》</a></p>
+<p>人类的研究成果，就像从树上摘果子，你把种子再种下去，就能长出更多的树。AI 的成果就像开矿，你一次性摘到了所有的果子，什么也长不出来，之后大地就变得荒芜了。</p>
+<p>-- <a href="https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/">陶哲轩</a>，著名数学家（<a href="https://github.com/ruanyf/weekly/issues/14574">@funyeah</a> 投稿）</p>
 <p>2、</p>
-<p>AI 的发展速度远远超出了我的预期，留给人类应对挑战的时间远远不够。尽管这些系统确实会带来——事实上，它们已经带来了——许多奇迹，但它们也带来了巨大的灾难风险。</p>
-<p>-- <a href="https://neuralnetworksanddeeplearning.com/">Michael Nielsen</a>，量子科学家，解释为什么把自己的免费教程《神经网络和深度学习》从网上取下</p>
+<p>我精疲力竭了。一方面，我对 AI 带来的种种可能性，感到无比兴奋；另一方面，我感觉自己跟不上节奏。</p>
+<p>要做的事情太多，需要改变的事情太多，想要探索和实现的想法也太多，注意力非常分散。</p>
+<p>我现在能更轻松地将想法变成现实，但想要引起用户的注意，进行传播，感觉比以往任何时候都更加困难，根本没人关注你做的东西。</p>
+<p>-- <a href="https://news.ycombinator.com/item?id=50808749">Hacker News 读者</a></p>
 <p>3、</p>
-<p>如今，程序员的价值体现在，理解哪些东西可以构建，哪些东西值得构建，以及决定构建这些东西时需要权衡哪些利弊？哪些特性至关重要？如何确保它们的性能和安全性等等。</p>
-<p>唯一一项价值正在逐渐消失的程序员技能，就是坐下来编写代码的能力。不幸的是，编写代码正是很多程序员真正喜欢的事情，那是他们工作中最喜欢的部分。</p>
-<p>-- <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">西蒙·威利森</a>，著名程序员</p>
+<p>AI 使论文写作变得轻而易举，论文不再是衡量学术能力和学术成果的重要指标。学者们应该专注于解决实际问题，而不是仅仅产出文字。</p>
+<p>-- <a href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/">《写论文不再是一种信号》</a></p>
 <p>4、</p>
-<p>去年很好玩。那时候，模型还没那么厉害，所以每个细节我都得自己在意。每一样东西，我都一直推，推到里面有我的想法、我的设计为止。工具在旁边帮忙，方向盘在我手上。</p>
-<p>现在角色反过来了。我们把想要的说出来，然后看着东西做完、送回来。越来越多时候，我们只是看着，模型在推着我赛跑。 </p>
-<p>-- <a href="https://ryo.lu/journal/the-race-is-not-inevitable?locale=zh">《Ryo 的日志》</a></p>
-<p>5、</p>
-<p>任何与电脑打交道的人，都可能患上电脑病。这是一种非常严重的疾病，会干扰工作。</p>
-<p>症状就是你放下手里的工作，开始玩弄电脑。它太神奇了，你可以设置各种开关。如果你足够聪明，很快就能在一台机器上完成越来越复杂的操作。</p>
-<p>你满足于玩弄电脑，简直上瘾了，有一种看到自己能做多少事情的快感。</p>
-<p>-- <a href="https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/">理查德·费曼</a>，著名物理学家</p>
+<p>在一部电影里，情报官都遵守一条规则：如果九名情报官员达成一致，第十位必须假设他们全错并寻求替代方案。这不是故意唱反调，而是因为共识是危险的，群体思维会致命。</p>
+<p>-- <a href="https://blainsmith.com/articles/10th-person/">《第十个人》</a></p>
 <!-- End -->
 
 <p><a href="https://dartnode.com" title="Powered by DartNode - Free VPS for Open Source"><img alt="Powered by DartNode" src="https://dartnode.com/branding/DN-Open-Source-sm.png" /></a></p>
