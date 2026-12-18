@@ -29,101 +29,111 @@
 - [资源](https://cdn.jsdelivr.net/gh/LiLittleCat/tools-in-ruanyf-weekly/docs/resources.md)
 
 ## 最新一期
-<!-- <currentVersion>423</currentVersion> -->
+<!-- <currentVersion>424</currentVersion> -->
 <!-- Begin -->
-# [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md)
+# [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md)
 ### 工具
 
 
-1、[meta](https://github.com/gitkb/meta)
+1、[Zellij](https://zellij.dev/)
 
-一个管理多 Git 仓库的工具，它可以让关联项目不必放在一个 monorepo 里面，而是作为多个独立仓库进行统一管理。
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121501.webp)
 
-2、[猫密码](https://www.catpassword.com/)
+一个较新的终端复用器，可以当做终端模拟器使用，也可以在一个终端里面管理多个远程连接，中断后还能连上，可以替代 Tmux。
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120906.webp)
+2、[Portable Markdown](https://portablemarkdown.com/)
 
-一个生成随机密码的网站，使用 Web Crypto API，可以离线使用。UI 是一只猫踩过键盘的动画。
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121502.webp)
 
-3、[SwiftCrossUI](https://github.com/moreSwift/swift-cross-ui)
+一种扩展的 Markdown 语法，可以包含样式、字体和图像，因此跨平台打开时，文档样式是一致的，它用来替代 PDF 格式。
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120918.webp)
+3、[RSCode](https://github.com/rokartur/rscode)
 
-一套跨平台的 UI 组件，用来通过 Swift 语言，为各种桌面和手机系统，生成原生的图形界面应用。
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121603.webp)
 
-4、[Weavon](https://github.com/weavon/weavon)
+使用 Rust 语言重写的 VS Code，据说一致性超过95%。
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121010.webp)
+4、[Termina](https://github.com/Lyra-Language/termina)
 
-一个命令行工具，用来转换文档格式，支持 Markdown、Word、HTML、LaTeX、PDF 等数十种格式互转，可以充当 Pandoc 的替代品。
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121713.webp)
 
-5、[dfdu](https://github.com/jordond/dfdu)
+一个终端模拟器，特点就是它的命令行是真正的文本编辑器，输入都在窗口底部的输入框，编辑完成后，命令才传给提示符，参见[这篇介绍文章](https://lyra-website.avrame.workers.dev/blog/termina/)。
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121011.webp)
+5、[GiliGili](https://github.com/mengdehong/GiliGili)
 
-一个终端应用，可视化展示磁盘占用情况。
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121703.webp)
 
-6、[MoCast](https://github.com/ismoshushi/mocast)
+Rust 和 GPUI 构建的第三方哔哩哔哩的跨平台桌面客户端，资源占用低。（[@mengdehong](https://github.com/ruanyf/weekly/issues/15199) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120501.webp)
+6、[GalaSphere 2027](https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027)
 
-安卓的播客客户端，把订阅、播放、字幕、翻译放在一起，可以为英文播客生成中文字幕。（[@ismoshushi](https://github.com/ruanyf/weekly/issues/14196) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121704.webp)
 
-7、[ezNTFS](https://github.com/ixiehao/ezNTFS)
+3D 球体年会抽奖大屏，可离线使用。（[@Dreamt-Deer-Waking-Fish](https://github.com/ruanyf/weekly/issues/15085) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120502.webp)
+7、[MiBand Pulse](https://github.com/chiehmin/miband-pulse)
 
-让 Mac 电脑读写 NTFS 格式的设备，免费开源。（[@ixiehao](https://github.com/ruanyf/weekly/issues/14198) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121705.webp)
 
-8、[netwatch](https://github.com/matthart1983/netwatch)
+小米手环已经采集了夜间 HRV、静息心率、血氧、睡眠分期这些底层数据，但在官方 App 没有很好展示，这个开源安卓/iOS App 把这些数据展示出来。（[@chiehmin](https://github.com/ruanyf/weekly/issues/15021) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120503.webp)
+8、[DiffTape](https://github.com/Hugohong258/difftape)
 
-终端里的网络诊断工具，实时抓包并解码，显示每个连接属于哪个进程。（[@matthart1983](https://github.com/ruanyf/weekly/issues/14296) 投稿）
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121707.webp)
 
-9、[SQLiteAnything](https://github.com/topcss/SQLiteAnything)
+将代码 Diff 变成一段 SVG 动画。（[@Hugohong258](https://github.com/ruanyf/weekly/issues/14965) 投稿）
 
-这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Reids、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（[@topcss](https://github.com/ruanyf/weekly/issues/14378) 投稿）
+9、[Lightweight-SRT](https://github.com/gfddmw/Lightweight-SRT)
 
-10、[Noda](https://github.com/woodti/noda)（诺达画板）
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121708.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120801.webp)
+纯离线使用的手语翻译安卓 App。（[@gfddmw](https://github.com/ruanyf/weekly/issues/14853) 投稿）
 
-macOS 原生应用，无限白板，用于绘制架构图，可以切换 Excalidraw 风格和 Draw.io 风格，安装包仅 3.4 MB。（[@woodti](https://github.com/ruanyf/weekly/issues/14489) 投稿）
+10、[信语 OpenBoard](https://github.com/openboard-chat/openboard)
 
-11、[Voxril](https://github.com/Harrison-Yuan/Voxril)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121709.webp)
 
-一个翻唱应用，将歌曲里面歌手的声音换成你的声音。（[@Harrison-Yuan](https://github.com/ruanyf/weekly/issues/14507) 投稿）
+自托管的即时通信软件，可以跑在 Cloudflare Workers，提供 Android / 鸿蒙 / Windows / Linux / Web 客户端。（[@openboard-chat](https://github.com/ruanyf/weekly/issues/14842) 投稿）
 
-12、[GitStride](https://github.com/zwyyy456/gitstride)（迹程）
+11、[破框](https://github.com/holynova/photo-breakout)（Photo ）
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120802.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121710.webp)
 
-iOS/macOS 应用，GitHub Projects 的客户端，用 GitHub Projects 来管理项目。（[@zwyyy456](https://github.com/ruanyf/weekly/issues/14436) 投稿）
+为照片添加背景网格，做出人物"跃出"网格的效果。（[@holynova](https://github.com/ruanyf/weekly/issues/14748) 投稿）
 
-13、[Frostline](https://github.com/Yvsleyen00941/Frostline)
+12、[coneshare](https://github.com/coneshare/coneshare)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120804.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121711.webp)
 
-一个 Mac/Win 应用，让桌面下雪，落在每个打开的窗口顶部，慢慢积厚；每隔一段时间，一辆红色的小铲车会开过来铲雪。（[@Yvsleyen00941](https://github.com/ruanyf/weekly/issues/14483) 投稿）
+一个自托管的文档分享工具，可以了解对方有没有打开、每一页停留了多久，还有动态水印防转发/防截图。（[@xiez](https://github.com/ruanyf/weekly/issues/14689) 投稿）
 
 
 ### 资源
 
 
-1、[唐诗 GPT](https://github.com/zhushen12580/tangshi-gpt)
+1、[猫咪抚摸模拟器](https://pet-the-cat.pages.dev/)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026120803.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121604.webp)
 
-在浏览器里，用唐诗训练一个模型，让它学会写唐诗，训练过程可视化显示，适合想直观了解 GPT 训练过程的人。（[@zhushen12580](https://github.com/ruanyf/weekly/issues/14448) 投稿）
+在网站上模拟抚摸猫咪。
 
-2、[电子游戏关卡博物馆](https://noclip.website/)
+2、[qc-meteo](https://github.com/xiaoguo123456/qc-meteo)（晴川观象）
 
-![](https://cdn.beekka.com/blogimg/asset/202512/bg2025121902.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121706.webp)
 
-这个网站收集了很多老游戏的关卡，并且把它们都转成了 WebAssembly，你可以在浏览器预览这些关卡（下图）。
+免费不限额的气象与数值天气预报开放 API 平台。（[@xiaoguo123456](https://github.com/ruanyf/weekly/issues/14967) 投稿）
 
-![](https://cdn.beekka.com/blogimg/asset/202512/bg2025121904.webp)
+3、[公益影像档案馆](https://psa-archive.pages.dev/)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121406.webp)
+
+该网站收集了1986年到2026年的公益影像，目前共有176部，中国56部、世界120部。（[@wqe1212](https://github.com/ruanyf/weekly/issues/14820) 投稿）
+
+4、[Cloudflare 的2026年互联网使用报告](https://radar.cloudflare.com/zh-cn/year-in-review/2026)（中文）
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121712.webp)
+
+Cloudflare 从互联网使用量的角度，回顾了2026年，比如世界杯期间和 GTA6 发售期间的流量波动，以及机器人流量第一次超过人类流量。
 
 
 ### 言论
@@ -131,31 +141,33 @@ iOS/macOS 应用，GitHub Projects 的客户端，用 GitHub Projects 来管理�
 
 1、
 
-人类的研究成果，就像从树上摘果子，你把种子再种下去，就能长出更多的树。AI 的成果就像开矿，你一次性摘到了所有的果子，什么也长不出来，之后大地就变得荒芜了。
+世界上只有两种人：一种是已经遭受过数据丢失灾难的人，另一种是将要遭受数据丢失灾难的人。
 
--- [陶哲轩](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)，著名数学家（[@funyeah](https://github.com/ruanyf/weekly/issues/14574) 投稿）
+-- [《备份并不简单》](https://filipovski.net/2026/09/16/backups-arent-simple.html)
 
 2、
 
-我精疲力竭了。一方面，我对 AI 带来的种种可能性，感到无比兴奋；另一方面，我感觉自己跟不上节奏。
+十几岁的时候，我尝试安装 Linux 系统，遇到了各种各样的问题，于是去 IRC 聊天室寻求帮助。在这个过程中，我结交了一些朋友。现在，我直接问 Claude 就行了。
 
-要做的事情太多，需要改变的事情太多，想要探索和实现的想法也太多，注意力非常分散。
+AI 让所有人都不必寻求他人帮助，我们不再需要彼此。我仍然有朋友，但我的朋友都是在 AI 出现之前，通过各种社群认识的。现在的年轻人没有这样的机会了。
 
-我现在能更轻松地将想法变成现实，但想要引起用户的注意，进行传播，感觉比以往任何时候都更加困难，根本没人关注你做的东西。
-
--- [Hacker News 读者](https://news.ycombinator.com/item?id=50808749)
+-- [《我们不要“只是消磨时间”》](https://borretti.me/article/we-wont-just-hang-out)
 
 3、
 
-AI 使论文写作变得轻而易举，论文不再是衡量学术能力和学术成果的重要指标。学者们应该专注于解决实际问题，而不是仅仅产出文字。
+当生活中大多数事物都存在于那块小小的、明亮的矩形屏幕之中，当你主要通过屏幕来体验生活，你很容易误以为，所有东西都是新的，所有事情都很紧急，一切都瞬息万变。
 
--- [《写论文不再是一种信号》](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
+在你睡觉的间隙，一夜之间发生了五千件新事，你最好赶紧跟上！
+
+我们离奇点总是只有两三年之遥，不是吗？
+
+-- [namtao.com](https://www.namtao.com/it-s-not-wasted-data/)
 
 4、
 
-在一部电影里，情报官都遵守一条规则：如果九名情报官员达成一致，第十位必须假设他们全错并寻求替代方案。这不是故意唱反调，而是因为共识是危险的，群体思维会致命。
+我早知道人生道路的结局只有一个——鲁迅说是“坟”，而其实有时候是连“坟”也未必有的——而通往这个结局的道路却可以有无数条。要让宿命的人生变得有趣，就尽可能地多走几条路。
 
--- [《第十个人》](https://blainsmith.com/articles/10th-person/)
+-- 方舟子[《我的经典》](http://xysblogs.org/fangzhouzi/archives/790)
 
 
 <!-- End -->

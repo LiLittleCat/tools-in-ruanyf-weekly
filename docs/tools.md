@@ -1,5 +1,81 @@
 # 工具
 
+## [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md#工具)
+
+
+1、[Zellij](https://zellij.dev/)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121501.webp)
+
+一个较新的终端复用器，可以当做终端模拟器使用，也可以在一个终端里面管理多个远程连接，中断后还能连上，可以替代 Tmux。
+
+2、[Portable Markdown](https://portablemarkdown.com/)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121502.webp)
+
+一种扩展的 Markdown 语法，可以包含样式、字体和图像，因此跨平台打开时，文档样式是一致的，它用来替代 PDF 格式。
+
+3、[RSCode](https://github.com/rokartur/rscode)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121603.webp)
+
+使用 Rust 语言重写的 VS Code，据说一致性超过95%。
+
+4、[Termina](https://github.com/Lyra-Language/termina)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121713.webp)
+
+一个终端模拟器，特点就是它的命令行是真正的文本编辑器，输入都在窗口底部的输入框，编辑完成后，命令才传给提示符，参见[这篇介绍文章](https://lyra-website.avrame.workers.dev/blog/termina/)。
+
+5、[GiliGili](https://github.com/mengdehong/GiliGili)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121703.webp)
+
+Rust 和 GPUI 构建的第三方哔哩哔哩的跨平台桌面客户端，资源占用低。（[@mengdehong](https://github.com/ruanyf/weekly/issues/15199) 投稿）
+
+6、[GalaSphere 2027](https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121704.webp)
+
+3D 球体年会抽奖大屏，可离线使用。（[@Dreamt-Deer-Waking-Fish](https://github.com/ruanyf/weekly/issues/15085) 投稿）
+
+7、[MiBand Pulse](https://github.com/chiehmin/miband-pulse)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121705.webp)
+
+小米手环已经采集了夜间 HRV、静息心率、血氧、睡眠分期这些底层数据，但在官方 App 没有很好展示，这个开源安卓/iOS App 把这些数据展示出来。（[@chiehmin](https://github.com/ruanyf/weekly/issues/15021) 投稿）
+
+8、[DiffTape](https://github.com/Hugohong258/difftape)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121707.webp)
+
+将代码 Diff 变成一段 SVG 动画。（[@Hugohong258](https://github.com/ruanyf/weekly/issues/14965) 投稿）
+
+9、[Lightweight-SRT](https://github.com/gfddmw/Lightweight-SRT)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121708.webp)
+
+纯离线使用的手语翻译安卓 App。（[@gfddmw](https://github.com/ruanyf/weekly/issues/14853) 投稿）
+
+10、[信语 OpenBoard](https://github.com/openboard-chat/openboard)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121709.webp)
+
+自托管的即时通信软件，可以跑在 Cloudflare Workers，提供 Android / 鸿蒙 / Windows / Linux / Web 客户端。（[@openboard-chat](https://github.com/ruanyf/weekly/issues/14842) 投稿）
+
+11、[破框](https://github.com/holynova/photo-breakout)（Photo ）
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121710.webp)
+
+为照片添加背景网格，做出人物"跃出"网格的效果。（[@holynova](https://github.com/ruanyf/weekly/issues/14748) 投稿）
+
+12、[coneshare](https://github.com/coneshare/coneshare)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121711.webp)
+
+一个自托管的文档分享工具，可以了解对方有没有打开、每一页停留了多久，还有动态水印防转发/防截图。（[@xiez](https://github.com/ruanyf/weekly/issues/14689) 投稿）
+
+
 ## [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md#工具)
 
 

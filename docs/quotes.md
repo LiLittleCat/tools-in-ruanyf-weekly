@@ -1,5 +1,39 @@
 # 言论
 
+## [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md#言论)
+
+
+1、
+
+世界上只有两种人：一种是已经遭受过数据丢失灾难的人，另一种是将要遭受数据丢失灾难的人。
+
+-- [《备份并不简单》](https://filipovski.net/2026/09/16/backups-arent-simple.html)
+
+2、
+
+十几岁的时候，我尝试安装 Linux 系统，遇到了各种各样的问题，于是去 IRC 聊天室寻求帮助。在这个过程中，我结交了一些朋友。现在，我直接问 Claude 就行了。
+
+AI 让所有人都不必寻求他人帮助，我们不再需要彼此。我仍然有朋友，但我的朋友都是在 AI 出现之前，通过各种社群认识的。现在的年轻人没有这样的机会了。
+
+-- [《我们不要“只是消磨时间”》](https://borretti.me/article/we-wont-just-hang-out)
+
+3、
+
+当生活中大多数事物都存在于那块小小的、明亮的矩形屏幕之中，当你主要通过屏幕来体验生活，你很容易误以为，所有东西都是新的，所有事情都很紧急，一切都瞬息万变。
+
+在你睡觉的间隙，一夜之间发生了五千件新事，你最好赶紧跟上！
+
+我们离奇点总是只有两三年之遥，不是吗？
+
+-- [namtao.com](https://www.namtao.com/it-s-not-wasted-data/)
+
+4、
+
+我早知道人生道路的结局只有一个——鲁迅说是“坟”，而其实有时候是连“坟”也未必有的——而通往这个结局的道路却可以有无数条。要让宿命的人生变得有趣，就尽可能地多走几条路。
+
+-- 方舟子[《我的经典》](http://xysblogs.org/fangzhouzi/archives/790)
+
+
 ## [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md#言论)
 
 

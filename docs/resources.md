@@ -1,5 +1,33 @@
 # 资源
 
+## [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md#资源)
+
+
+1、[猫咪抚摸模拟器](https://pet-the-cat.pages.dev/)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121604.webp)
+
+在网站上模拟抚摸猫咪。
+
+2、[qc-meteo](https://github.com/xiaoguo123456/qc-meteo)（晴川观象）
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121706.webp)
+
+免费不限额的气象与数值天气预报开放 API 平台。（[@xiaoguo123456](https://github.com/ruanyf/weekly/issues/14967) 投稿）
+
+3、[公益影像档案馆](https://psa-archive.pages.dev/)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121406.webp)
+
+该网站收集了1986年到2026年的公益影像，目前共有176部，中国56部、世界120部。（[@wqe1212](https://github.com/ruanyf/weekly/issues/14820) 投稿）
+
+4、[Cloudflare 的2026年互联网使用报告](https://radar.cloudflare.com/zh-cn/year-in-review/2026)（中文）
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121712.webp)
+
+Cloudflare 从互联网使用量的角度，回顾了2026年，比如世界杯期间和 GTA6 发售期间的流量波动，以及机器人流量第一次超过人类流量。
+
+
 ## [科技爱好者周刊（第 423 期）：密码学发生了什么事](https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md#资源)
 
 
