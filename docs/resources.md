@@ -1,5 +1,31 @@
 # 资源
 
+## [科技爱好者周刊（第 425 期）：数学末日](https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md#资源)
+
+
+1、[看会儿画](https://art.halfbvg.com)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122303.webp)
+
+在线画廊，收录了2.4万幅世界各国的名画，可以放大查看高清图片。（[@AnonBug](https://github.com/ruanyf/weekly/issues/15289) 投稿）
+
+2、[Sidonia](https://github.com/Aleph1-9012/Sidonia)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122325.webp)
+
+Linux 开机启动软件 GRUB 的一套黑、红、白配色的主题，共5种。（[@Aleph1-9012](https://github.com/ruanyf/weekly/issues/15410) 投稿）
+
+3、[PostgreSQL 实例教程](https://github.com/boringcollege/postgres-by-example)（Postgres by Example）
+
+一个通过 SQL 示例学习 PostgreSQL 数据库的教程，每节课都很简短，只需几分钟即可读完，并且都配有一个 .sql 文件。
+
+4、[Docker 轻松上手](https://learn-how-docker-works.vercel.app/)
+
+![](https://cdn.beekka.com/blogimg/asset/202601/bg2026011401.webp)
+
+一个开源的互动式 Docker 入门网页教程（Docker made easy）。
+
+
 ## [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md#资源)
 
 

@@ -1,5 +1,43 @@
 # 言论
 
+## [科技爱好者周刊（第 425 期）：数学末日](https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md#言论)
+
+
+1、
+
+很多人说，以前的互联网更好。其实，他们怀念的并非那时的互联网，而是青少年时期那种初次体验一切的经历：结识新朋友或恋人，接触新思想和亚文化等等。
+
+-- [《互联网并没有变差，只是你老了》](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
+
+2、
+
+人类是追求舒适的生物，我们总是选择阻力最小的道路，不这样做非常困难。但是，这样不利于一个人的成长，成长需要逆流而上，你需要刻意地为自己引入阻力。
+
+-- [《阻力是成长的必要条件》](https://jameelur.com/blog/overcoming-friction-leads-to-growth)
+
+3、
+
+我不知道接下来会发生什么。但我觉得不会无聊。
+
+-- [Daniel Stenberg](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)，curl 项目创始人，展望2027年 AI 对项目的影响
+
+4、
+
+我遇到一个网站的验证码，点击后弹出一个窗口，提示有2个“手动验证步骤”：1. 按 Win + R 键；2. 按 Ctrl + V 键，然后按“运行”按钮。
+
+起初我以为这是一种新型的验证码，需要操作实体键盘。但我很快意识到，这是诱骗我在自己的电脑上，运行复制到粘贴板的脚本。
+
+-- [Hacker News 读者](https://news.ycombinator.com/item?id=49084404)
+
+5、
+
+追逐每个潮流并不会让你成为更优秀的工程师，也不会让你成为更好的人，但它绝对会让你更容易分心。
+
+有些人每周都追逐新的模型，就属于这种情况。
+
+-- [《错过的乐趣》](https://luminousmen.com/post/the-joy-of-missing-out/)
+
+
 ## [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md#言论)
 
 

@@ -29,111 +29,103 @@
 - [资源](https://cdn.jsdelivr.net/gh/LiLittleCat/tools-in-ruanyf-weekly/docs/resources.md)
 
 ## 最新一期
-<!-- <currentVersion>424</currentVersion> -->
+<!-- <currentVersion>425</currentVersion> -->
 <!-- Begin -->
-# [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md)
+# [科技爱好者周刊（第 425 期）：数学末日](https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md)
 ### 工具
 
 
-1、[Zellij](https://zellij.dev/)
+1、[Stalwart](https://github.com/stalwartlabs/mail-server)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121501.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122413.webp)
 
-一个较新的终端复用器，可以当做终端模拟器使用，也可以在一个终端里面管理多个远程连接，中断后还能连上，可以替代 Tmux。
+开源的一体化全功能邮件服务器，可以将服务器用来收发邮件。
 
-2、[Portable Markdown](https://portablemarkdown.com/)
+2、[binvis.io](https://binvis.io)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121502.webp)
+![](https://cdn.beekka.com/blogimg/asset/202608/bg2026082901.webp)
 
-一种扩展的 Markdown 语法，可以包含样式、字体和图像，因此跨平台打开时，文档样式是一致的，它用来替代 PDF 格式。
+上传任意二进制文件，显示该文件的字节可视化图。
 
-3、[RSCode](https://github.com/rokartur/rscode)
+3、[Kahuna](https://github.com/hummingme/kahuna)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121603.webp)
+![](https://cdn.beekka.com/blogimg/asset/202504/bg2025040901.webp)
 
-使用 Rust 语言重写的 VS Code，据说一致性超过95%。
+浏览器插件，用来管理浏览器内置 indexedDB 数据库，如果当前网页使用了 indexedDB，也会自动提示。
 
-4、[Termina](https://github.com/Lyra-Language/termina)
+4、[Dropflow](https://github.com/chearon/dropflow)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121713.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122414.webp)
 
-一个终端模拟器，特点就是它的命令行是真正的文本编辑器，输入都在窗口底部的输入框，编辑完成后，命令才传给提示符，参见[这篇介绍文章](https://lyra-website.avrame.workers.dev/blog/termina/)。
+一个独立实现的 CSS 引擎，不通过浏览器就能渲染 CSS 代码，适合用于后端渲染网页代码生成 PDF 或图像。
 
-5、[GiliGili](https://github.com/mengdehong/GiliGili)
+5、[BunkerWeb](https://github.com/bunkerity/bunkerweb)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121703.webp)
+![](https://cdn.beekka.com/blogimg/asset/202412/bg2024123106.webp)
 
-Rust 和 GPUI 构建的第三方哔哩哔哩的跨平台桌面客户端，资源占用低。（[@mengdehong](https://github.com/ruanyf/weekly/issues/15199) 投稿）
+开源的 Web 应用防火墙（WAF），过滤网站的恶意请求。
 
-6、[GalaSphere 2027](https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027)
+6、[Corvus](https://github.com/corvus-gateway/corvus)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121704.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122310.webp)
 
-3D 球体年会抽奖大屏，可离线使用。（[@Dreamt-Deer-Waking-Fish](https://github.com/ruanyf/weekly/issues/15085) 投稿）
+一款开源的反向代理，内置了 Web 应用防火墙（WAF）、免费 SSL 证书及自动续期、请求限速、机器人防护等。（[@moonjikwang](https://github.com/ruanyf/weekly/issues/15404) 投稿）
 
-7、[MiBand Pulse](https://github.com/chiehmin/miband-pulse)
+7、[Airtrove](https://github.com/bonaysoft/airtrove)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121705.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122302.webp)
 
-小米手环已经采集了夜间 HRV、静息心率、血氧、睡眠分期这些底层数据，但在官方 App 没有很好展示，这个开源安卓/iOS App 把这些数据展示出来。（[@chiehmin](https://github.com/ruanyf/weekly/issues/15021) 投稿）
+运行在 Cloudflare Workers 的媒体服务器，支持找片、下载、播放等各种功能，不需要自己架设 NAS。（[@saltbo](https://github.com/ruanyf/weekly/issues/15287) 投稿）
 
-8、[DiffTape](https://github.com/Hugohong258/difftape)
+8、[GeoSketch](https://github.com/Allen-Lofy/GeoSketch)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121707.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122326.webp)
 
-将代码 Diff 变成一段 SVG 动画。（[@Hugohong258](https://github.com/ruanyf/weekly/issues/14965) 投稿）
+一个开源的桌面软件，用来几何画板，绘制数学曲线。（[@Allen-Lofy](https://github.com/ruanyf/weekly/issues/15449) 投稿）
 
-9、[Lightweight-SRT](https://github.com/gfddmw/Lightweight-SRT)
+9、[svg2lottie](https://github.com/XueHua-s/svg2lottie)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121708.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122327.webp)
 
-纯离线使用的手语翻译安卓 App。（[@gfddmw](https://github.com/ruanyf/weekly/issues/14853) 投稿）
+基于 Rust + WebAssembly 的网页应用，将 SVG 与 CSS 动画编译为 Lottie JSON 格式。（[@XueHua-s](https://github.com/ruanyf/weekly/issues/15490) 投稿）
 
-10、[信语 OpenBoard](https://github.com/openboard-chat/openboard)
+10、[zerorgb](https://github.com/sao-coding/zerorgb)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121709.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122328.webp)
 
-自托管的即时通信软件，可以跑在 Cloudflare Workers，提供 Android / 鸿蒙 / Windows / Linux / Web 客户端。（[@openboard-chat](https://github.com/ruanyf/weekly/issues/14842) 投稿）
+Windows 开源应用，控制 RGB 灯效、风扇曲线等硬件。（[@sao-coding](https://github.com/ruanyf/weekly/issues/15563) 投稿）
 
-11、[破框](https://github.com/holynova/photo-breakout)（Photo ）
+11、[TapMap](https://github.com/olalie/tapmap)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121710.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122329.webp)
 
-为照片添加背景网格，做出人物"跃出"网格的效果。（[@holynova](https://github.com/ruanyf/weekly/issues/14748) 投稿）
-
-12、[coneshare](https://github.com/coneshare/coneshare)
-
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121711.webp)
-
-一个自托管的文档分享工具，可以了解对方有没有打开、每一页停留了多久，还有动态水印防转发/防截图。（[@xiez](https://github.com/ruanyf/weekly/issues/14689) 投稿）
+跨平台的桌面软件，可视化显示当前电脑与什么位置进行网络通信。（[@olalie](https://github.com/ruanyf/weekly/issues/15634) 投稿）
 
 
 ### 资源
 
 
-1、[猫咪抚摸模拟器](https://pet-the-cat.pages.dev/)
+1、[看会儿画](https://art.halfbvg.com)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121604.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122303.webp)
 
-在网站上模拟抚摸猫咪。
+在线画廊，收录了2.4万幅世界各国的名画，可以放大查看高清图片。（[@AnonBug](https://github.com/ruanyf/weekly/issues/15289) 投稿）
 
-2、[qc-meteo](https://github.com/xiaoguo123456/qc-meteo)（晴川观象）
+2、[Sidonia](https://github.com/Aleph1-9012/Sidonia)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121706.webp)
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122325.webp)
 
-免费不限额的气象与数值天气预报开放 API 平台。（[@xiaoguo123456](https://github.com/ruanyf/weekly/issues/14967) 投稿）
+Linux 开机启动软件 GRUB 的一套黑、红、白配色的主题，共5种。（[@Aleph1-9012](https://github.com/ruanyf/weekly/issues/15410) 投稿）
 
-3、[公益影像档案馆](https://psa-archive.pages.dev/)
+3、[PostgreSQL 实例教程](https://github.com/boringcollege/postgres-by-example)（Postgres by Example）
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121406.webp)
+一个通过 SQL 示例学习 PostgreSQL 数据库的教程，每节课都很简短，只需几分钟即可读完，并且都配有一个 .sql 文件。
 
-该网站收集了1986年到2026年的公益影像，目前共有176部，中国56部、世界120部。（[@wqe1212](https://github.com/ruanyf/weekly/issues/14820) 投稿）
+4、[Docker 轻松上手](https://learn-how-docker-works.vercel.app/)
 
-4、[Cloudflare 的2026年互联网使用报告](https://radar.cloudflare.com/zh-cn/year-in-review/2026)（中文）
+![](https://cdn.beekka.com/blogimg/asset/202601/bg2026011401.webp)
 
-![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121712.webp)
-
-Cloudflare 从互联网使用量的角度，回顾了2026年，比如世界杯期间和 GTA6 发售期间的流量波动，以及机器人流量第一次超过人类流量。
+一个开源的互动式 Docker 入门网页教程（Docker made easy）。
 
 
 ### 言论
@@ -141,33 +133,37 @@ Cloudflare 从互联网使用量的角度，回顾了2026年，比如世界杯�
 
 1、
 
-世界上只有两种人：一种是已经遭受过数据丢失灾难的人，另一种是将要遭受数据丢失灾难的人。
+很多人说，以前的互联网更好。其实，他们怀念的并非那时的互联网，而是青少年时期那种初次体验一切的经历：结识新朋友或恋人，接触新思想和亚文化等等。
 
--- [《备份并不简单》](https://filipovski.net/2026/09/16/backups-arent-simple.html)
+-- [《互联网并没有变差，只是你老了》](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 
 2、
 
-十几岁的时候，我尝试安装 Linux 系统，遇到了各种各样的问题，于是去 IRC 聊天室寻求帮助。在这个过程中，我结交了一些朋友。现在，我直接问 Claude 就行了。
+人类是追求舒适的生物，我们总是选择阻力最小的道路，不这样做非常困难。但是，这样不利于一个人的成长，成长需要逆流而上，你需要刻意地为自己引入阻力。
 
-AI 让所有人都不必寻求他人帮助，我们不再需要彼此。我仍然有朋友，但我的朋友都是在 AI 出现之前，通过各种社群认识的。现在的年轻人没有这样的机会了。
-
--- [《我们不要“只是消磨时间”》](https://borretti.me/article/we-wont-just-hang-out)
+-- [《阻力是成长的必要条件》](https://jameelur.com/blog/overcoming-friction-leads-to-growth)
 
 3、
 
-当生活中大多数事物都存在于那块小小的、明亮的矩形屏幕之中，当你主要通过屏幕来体验生活，你很容易误以为，所有东西都是新的，所有事情都很紧急，一切都瞬息万变。
+我不知道接下来会发生什么。但我觉得不会无聊。
 
-在你睡觉的间隙，一夜之间发生了五千件新事，你最好赶紧跟上！
-
-我们离奇点总是只有两三年之遥，不是吗？
-
--- [namtao.com](https://www.namtao.com/it-s-not-wasted-data/)
+-- [Daniel Stenberg](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)，curl 项目创始人，展望2027年 AI 对项目的影响
 
 4、
 
-我早知道人生道路的结局只有一个——鲁迅说是“坟”，而其实有时候是连“坟”也未必有的——而通往这个结局的道路却可以有无数条。要让宿命的人生变得有趣，就尽可能地多走几条路。
+我遇到一个网站的验证码，点击后弹出一个窗口，提示有2个“手动验证步骤”：1. 按 Win + R 键；2. 按 Ctrl + V 键，然后按“运行”按钮。
 
--- 方舟子[《我的经典》](http://xysblogs.org/fangzhouzi/archives/790)
+起初我以为这是一种新型的验证码，需要操作实体键盘。但我很快意识到，这是诱骗我在自己的电脑上，运行复制到粘贴板的脚本。
+
+-- [Hacker News 读者](https://news.ycombinator.com/item?id=49084404)
+
+5、
+
+追逐每个潮流并不会让你成为更优秀的工程师，也不会让你成为更好的人，但它绝对会让你更容易分心。
+
+有些人每周都追逐新的模型，就属于这种情况。
+
+-- [《错过的乐趣》](https://luminousmen.com/post/the-joy-of-missing-out/)
 
 
 <!-- End -->

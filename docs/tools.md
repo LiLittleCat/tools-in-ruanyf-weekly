@@ -1,5 +1,75 @@
 # 工具
 
+## [科技爱好者周刊（第 425 期）：数学末日](https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md#工具)
+
+
+1、[Stalwart](https://github.com/stalwartlabs/mail-server)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122413.webp)
+
+开源的一体化全功能邮件服务器，可以将服务器用来收发邮件。
+
+2、[binvis.io](https://binvis.io)
+
+![](https://cdn.beekka.com/blogimg/asset/202608/bg2026082901.webp)
+
+上传任意二进制文件，显示该文件的字节可视化图。
+
+3、[Kahuna](https://github.com/hummingme/kahuna)
+
+![](https://cdn.beekka.com/blogimg/asset/202504/bg2025040901.webp)
+
+浏览器插件，用来管理浏览器内置 indexedDB 数据库，如果当前网页使用了 indexedDB，也会自动提示。
+
+4、[Dropflow](https://github.com/chearon/dropflow)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122414.webp)
+
+一个独立实现的 CSS 引擎，不通过浏览器就能渲染 CSS 代码，适合用于后端渲染网页代码生成 PDF 或图像。
+
+5、[BunkerWeb](https://github.com/bunkerity/bunkerweb)
+
+![](https://cdn.beekka.com/blogimg/asset/202412/bg2024123106.webp)
+
+开源的 Web 应用防火墙（WAF），过滤网站的恶意请求。
+
+6、[Corvus](https://github.com/corvus-gateway/corvus)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122310.webp)
+
+一款开源的反向代理，内置了 Web 应用防火墙（WAF）、免费 SSL 证书及自动续期、请求限速、机器人防护等。（[@moonjikwang](https://github.com/ruanyf/weekly/issues/15404) 投稿）
+
+7、[Airtrove](https://github.com/bonaysoft/airtrove)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122302.webp)
+
+运行在 Cloudflare Workers 的媒体服务器，支持找片、下载、播放等各种功能，不需要自己架设 NAS。（[@saltbo](https://github.com/ruanyf/weekly/issues/15287) 投稿）
+
+8、[GeoSketch](https://github.com/Allen-Lofy/GeoSketch)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122326.webp)
+
+一个开源的桌面软件，用来几何画板，绘制数学曲线。（[@Allen-Lofy](https://github.com/ruanyf/weekly/issues/15449) 投稿）
+
+9、[svg2lottie](https://github.com/XueHua-s/svg2lottie)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122327.webp)
+
+基于 Rust + WebAssembly 的网页应用，将 SVG 与 CSS 动画编译为 Lottie JSON 格式。（[@XueHua-s](https://github.com/ruanyf/weekly/issues/15490) 投稿）
+
+10、[zerorgb](https://github.com/sao-coding/zerorgb)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122328.webp)
+
+Windows 开源应用，控制 RGB 灯效、风扇曲线等硬件。（[@sao-coding](https://github.com/ruanyf/weekly/issues/15563) 投稿）
+
+11、[TapMap](https://github.com/olalie/tapmap)
+
+![](https://cdn.beekka.com/blogimg/asset/202612/bg2026122329.webp)
+
+跨平台的桌面软件，可视化显示当前电脑与什么位置进行网络通信。（[@olalie](https://github.com/ruanyf/weekly/issues/15634) 投稿）
+
+
 ## [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md#工具)
 
 
